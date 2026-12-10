@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1"
+  version: "0.2"
 
 package:
   name: othpc
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/openturns/othpc/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 4a08f7e2cb9a5f6bf81cdc5cdb4be302a0d74eef8b5694ab5a07105b30daaf41
+  sha256: 361204844273cb1c9f351cf1b5fc877455d2997a79308f2c50790fb226916f26
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools
+    - hatchling
   run:
     - python >=${{ python_min }}
     - openturns
